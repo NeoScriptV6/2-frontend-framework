@@ -1,0 +1,15 @@
+{
+  "name": "frontend-framework",
+  "version": "1.0.0",
+  "main": "domFunctions.js",
+  "scripts": {
+    "dev": "http-server . -P http://10.10.254.5:8080? -p 8080 -c-1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "http-server": "^14.1.1"
+  }
+}
